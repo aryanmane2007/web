@@ -1,0 +1,1205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voice Rakshak - AI-powered voice fraud detection and authenticity risk assessment.">
+  <title>Voice Rakshak | AI Voice Security</title>
+
+  <link rel="stylesheet" href="voicerakshak.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+  <div class="grid-overlay"></div>
+
+
+  <!-- ================================= -->
+  <!-- NAVIGATION -->
+  <!-- ================================= -->
+
+  <header class="navbar">
+
+    <a href="#" class="brand" onclick="showPage('how'); return false;">
+      <div class="brand-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+
+      <div class="brand-text">
+        <span class="brand-name">VOICE <span>RAKSHAK</span></span>
+        <small>AI VOICE SECURITY</small>
+      </div>
+    </a>
+
+
+    <nav class="nav-links">
+
+      <button class="nav-btn active"
+              data-target="how"
+              onclick="showPage('how')">
+        How It Works
+      </button>
+
+      <button class="nav-btn"
+              data-target="purpose"
+              onclick="showPage('purpose')">
+        What It's Designed For
+      </button>
+
+      <button class="nav-btn"
+              data-target="architecture"
+              onclick="showPage('architecture')">
+        Architecture
+      </button>
+
+    </nav>
+
+
+    <button class="nav-cta" onclick="showPage('purpose')">
+      Explore System
+      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </button>
+
+
+    <button class="menu-toggle"
+            onclick="toggleMenu()"
+            aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+  </header>
+
+
+
+  <main>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 1 : HOW IT WORKS -->
+    <!-- ================================= -->
+
+    <section class="page active" id="how">
+
+
+      <!-- HERO -->
+
+      <div class="hero">
+
+        <div class="hero-content">
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            AI-POWERED VOICE AUTHENTICITY
+          </div>
+
+
+          <h1>
+            Trust the Voice.<br>
+            <span class="gradient-text">Verify the Reality.</span>
+          </h1>
+
+
+          <p class="hero-description">
+            Voice Rakshak is an AI-powered voice security system concept
+            designed to analyse audio signals, identify suspicious voice
+            patterns, and assess potential voice fraud risks.
+          </p>
+
+
+          <div class="hero-actions">
+
+            <button class="primary-btn"
+              onclick="document.getElementById('workflow').scrollIntoView({behavior:'smooth'})">
+              Discover How It Works
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button class="secondary-btn"
+              onclick="showPage('architecture')">
+              Explore Architecture
+            </button>
+
+          </div>
+
+
+          <div class="hero-meta">
+
+            <div class="meta-item">
+              <i class="fa-solid fa-wave-square"></i>
+              <span>Audio Intelligence</span>
+            </div>
+
+            <div class="meta-item">
+              <i class="fa-solid fa-shield"></i>
+              <span>Fraud Risk Analysis</span>
+            </div>
+
+            <div class="meta-item">
+              <i class="fa-solid fa-brain"></i>
+              <span>AI / ML Based</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- HERO VISUAL -->
+
+        <div class="hero-visual">
+
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+
+          <div class="voice-core">
+
+            <div class="core-glow"></div>
+
+            <div class="shield-symbol">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div class="waveform">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span>
+            </div>
+
+          </div>
+
+
+          <div class="floating-card card-top">
+
+            <div class="floating-icon purple">
+              <i class="fa-solid fa-microphone-lines"></i>
+            </div>
+
+            <div>
+              <strong>Voice Input</strong>
+              <small>Audio signal analysis</small>
+            </div>
+
+          </div>
+
+
+          <div class="floating-card card-bottom">
+
+            <div class="floating-icon cyan">
+              <i class="fa-solid fa-fingerprint"></i>
+            </div>
+
+            <div>
+              <strong>Trust Assessment</strong>
+              <small>Risk-based evaluation</small>
+            </div>
+
+          </div>
+
+
+          <div class="orbit-dot dot-one"></div>
+          <div class="orbit-dot dot-two"></div>
+          <div class="orbit-dot dot-three"></div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- HOW IT WORKS -->
+
+      <section class="workflow-section" id="workflow">
+
+        <div class="section-heading">
+
+          <span class="section-label">THE PROCESS</span>
+
+          <h2>
+            How <span class="gradient-text">Voice Rakshak</span> Works
+          </h2>
+
+          <p>
+            A structured AI-driven process that examines audio and evaluates
+            signals associated with potential voice manipulation.
+          </p>
+
+        </div>
+
+
+
+        <div class="workflow-grid">
+
+
+          <div class="workflow-card">
+
+            <div class="step-number">01</div>
+
+            <div class="feature-icon">
+              <i class="fa-solid fa-microphone"></i>
+            </div>
+
+            <h3>Voice Input</h3>
+
+            <p>
+              Audio is provided through an uploaded recording or a supported
+              recording interface.
+            </p>
+
+            <span class="card-tag">AUDIO CAPTURE</span>
+
+          </div>
+
+
+
+          <div class="workflow-card">
+
+            <div class="step-number">02</div>
+
+            <div class="feature-icon">
+              <i class="fa-solid fa-wave-square"></i>
+            </div>
+
+            <h3>Signal Processing</h3>
+
+            <p>
+              Audio preprocessing prepares the signal for further analysis,
+              including noise handling and standardisation.
+            </p>
+
+            <span class="card-tag">PREPROCESSING</span>
+
+          </div>
+
+
+
+          <div class="workflow-card">
+
+            <div class="step-number">03</div>
+
+            <div class="feature-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <h3>AI Analysis</h3>
+
+            <p>
+              Machine learning models examine relevant acoustic and
+              voice-pattern features for suspicious indicators.
+            </p>
+
+            <span class="card-tag">AI / ML DETECTION</span>
+
+          </div>
+
+
+
+          <div class="workflow-card">
+
+            <div class="step-number">04</div>
+
+            <div class="feature-icon">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+
+            <h3>Risk Evaluation</h3>
+
+            <p>
+              Analysed signals are evaluated to estimate the possibility
+              of spoofing, replay, or impersonation.
+            </p>
+
+            <span class="card-tag">RISK ASSESSMENT</span>
+
+          </div>
+
+
+
+          <div class="workflow-card">
+
+            <div class="step-number">05</div>
+
+            <div class="feature-icon">
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+
+            <h3>Result & Alert</h3>
+
+            <p>
+              The system presents an assessment with relevant indicators
+              to help users make informed decisions.
+            </p>
+
+            <span class="card-tag">DECISION SUPPORT</span>
+
+          </div>
+
+
+        </div>
+
+      </section>
+
+
+
+      <!-- STATEMENT -->
+
+      <section class="statement-section">
+
+        <div class="statement-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <div>
+
+          <span class="section-label">OUR APPROACH</span>
+
+          <h2>
+            Every Voice Deserves
+            <span class="gradient-text">Verification.</span>
+          </h2>
+
+          <p>
+            Voice Rakshak aims to make voice-based interactions safer by
+            providing AI-assisted analysis of suspicious audio patterns.
+          </p>
+
+        </div>
+
+      </section>
+
+    </section>
+
+
+
+
+    <!-- ================================= -->
+    <!-- PAGE 2 : WHAT IT IS DESIGNED FOR -->
+    <!-- ================================= -->
+
+    <section class="page" id="purpose">
+
+
+      <div class="page-hero">
+
+        <span class="section-label">PURPOSE & CAPABILITIES</span>
+
+        <h1>
+          Built to Protect<br>
+          <span class="gradient-text">Digital Voice Trust.</span>
+        </h1>
+
+        <p>
+          Voice Rakshak is designed to address emerging voice-based security
+          challenges by analysing suspicious audio and supporting
+          authenticity risk assessment.
+        </p>
+
+      </div>
+
+
+
+      <!-- CAPABILITIES -->
+
+      <section class="purpose-section">
+
+        <div class="section-heading">
+
+          <span class="section-label">WHAT IT IS DESIGNED FOR</span>
+
+          <h2>
+            Detect. Analyse.
+            <span class="gradient-text">Protect.</span>
+          </h2>
+
+          <p>
+            A conceptual AI security system focused on different forms
+            of voice-based deception.
+          </p>
+
+        </div>
+
+
+
+        <div class="capability-grid">
+
+
+          <div class="capability-card large-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-user-secret"></i>
+              </div>
+
+              <span class="capability-number">01</span>
+
+            </div>
+
+            <h3>Voice Impersonation Detection</h3>
+
+            <p>
+              Designed to identify suspicious voice characteristics that
+              may indicate an attempt to imitate another person's voice.
+            </p>
+
+            <div class="capability-decoration">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+
+          </div>
+
+
+
+          <div class="capability-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-repeat"></i>
+              </div>
+
+              <span class="capability-number">02</span>
+
+            </div>
+
+            <h3>Replay Attack Detection</h3>
+
+            <p>
+              Analyses audio for patterns that may be associated with
+              recorded voice playback.
+            </p>
+
+          </div>
+
+
+
+          <div class="capability-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+
+              <span class="capability-number">03</span>
+
+            </div>
+
+            <h3>AI Voice Spoofing</h3>
+
+            <p>
+              Aims to identify suspicious characteristics associated
+              with synthetic or manipulated speech.
+            </p>
+
+          </div>
+
+
+
+          <div class="capability-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+
+              <span class="capability-number">04</span>
+
+            </div>
+
+            <h3>Voice Risk Scoring</h3>
+
+            <p>
+              Presents a risk assessment based on the analysed audio
+              indicators rather than relying on a simple guess.
+            </p>
+
+          </div>
+
+
+
+          <div class="capability-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-fingerprint"></i>
+              </div>
+
+              <span class="capability-number">05</span>
+
+            </div>
+
+            <h3>Voice Authenticity Assessment</h3>
+
+            <p>
+              Helps evaluate whether an audio sample contains suspicious
+              signs that require further verification.
+            </p>
+
+          </div>
+
+
+
+          <div class="capability-card">
+
+            <div class="capability-top">
+
+              <div class="feature-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+              </div>
+
+              <span class="capability-number">06</span>
+
+            </div>
+
+            <h3>Fraud Awareness & Alerts</h3>
+
+            <p>
+              Designed to communicate potential risks and help users
+              take caution during voice-based interactions.
+            </p>
+
+          </div>
+
+
+        </div>
+
+      </section>
+
+
+
+
+      <!-- USE CASES -->
+
+      <section class="usecase-section">
+
+        <div class="section-heading">
+
+          <span class="section-label">REAL-WORLD RELEVANCE</span>
+
+          <h2>
+            Where Can It
+            <span class="gradient-text">Help?</span>
+          </h2>
+
+          <p>
+            Potential applications across everyday digital communication
+            and security-sensitive environments.
+          </p>
+
+        </div>
+
+
+
+        <div class="usecase-grid">
+
+
+          <div class="usecase-card">
+
+            <i class="fa-solid fa-phone-volume"></i>
+
+            <h3>Phone Call Security</h3>
+
+            <p>
+              Supporting awareness of suspicious voice-based calls.
+            </p>
+
+          </div>
+
+
+
+          <div class="usecase-card">
+
+            <i class="fa-solid fa-building-columns"></i>
+
+            <h3>Financial Safety</h3>
+
+            <p>
+              Helping assess voice fraud risks in financial interactions.
+            </p>
+
+          </div>
+
+
+
+          <div class="usecase-card">
+
+            <i class="fa-solid fa-building-shield"></i>
+
+            <h3>Enterprise Security</h3>
+
+            <p>
+              Supporting voice-related security checks in organisations.
+            </p>
+
+          </div>
+
+
+
+          <div class="usecase-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h3>Personal Protection</h3>
+
+            <p>
+              Increasing awareness of impersonation and synthetic voice risks.
+            </p>
+
+          </div>
+
+
+        </div>
+
+      </section>
+
+
+
+
+      <!-- IMPACT -->
+
+      <section class="impact-section">
+
+        <div class="impact-content">
+
+          <span class="section-label">THE BIGGER PICTURE</span>
+
+          <h2>
+            Building a Safer
+            <span class="gradient-text">Voice Ecosystem.</span>
+          </h2>
+
+          <p>
+            As synthetic audio becomes more accessible, evaluating voice
+            authenticity is increasingly important. Voice Rakshak explores
+            how AI and signal processing can contribute to that challenge.
+          </p>
+
+        </div>
+
+
+
+        <div class="impact-visual">
+
+          <div class="impact-ring ring-one"></div>
+          <div class="impact-ring ring-two"></div>
+
+          <div class="impact-center">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+
+          <span class="impact-orbit-icon icon-one">
+            <i class="fa-solid fa-microphone"></i>
+          </span>
+
+          <span class="impact-orbit-icon icon-two">
+            <i class="fa-solid fa-brain"></i>
+          </span>
+
+          <span class="impact-orbit-icon icon-three">
+            <i class="fa-solid fa-fingerprint"></i>
+          </span>
+
+        </div>
+
+      </section>
+
+    </section>
+
+
+
+
+    <!-- ================================= -->
+    <!-- PAGE 3 : ARCHITECTURE -->
+    <!-- ================================= -->
+
+    <section class="page" id="architecture">
+
+
+      <div class="page-hero">
+
+        <span class="section-label">SYSTEM DESIGN</span>
+
+        <h1>
+          Inside the<br>
+          <span class="gradient-text">Voice Intelligence Engine.</span>
+        </h1>
+
+        <p>
+          Explore the conceptual architecture behind Voice Rakshak,
+          from audio input and signal processing to AI-based risk evaluation.
+        </p>
+
+      </div>
+
+
+
+      <section class="architecture-section">
+
+
+        <div class="architecture-heading">
+
+          <div>
+            <span class="section-label">TECHNICAL OVERVIEW</span>
+
+            <h2>
+              System
+              <span class="gradient-text">Architecture</span>
+            </h2>
+          </div>
+
+          <div class="architecture-label">
+            <span class="status-dot"></span>
+            CONCEPTUAL PIPELINE
+          </div>
+
+        </div>
+
+
+
+        <div class="architecture-flow">
+
+
+          <!-- 01 AUDIO INPUT -->
+
+          <div class="architecture-layer">
+
+            <div class="layer-index">01</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-microphone-lines"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>Audio Input Layer</h3>
+                <span>INPUT</span>
+              </div>
+
+              <p>
+                Captures or receives the audio sample for analysis.
+              </p>
+
+              <div class="layer-items">
+                <span>Audio Upload</span>
+                <span>Voice Recording</span>
+                <span>Audio Stream</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="flow-connector">
+            <span></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+
+
+          <!-- 02 PREPROCESSING -->
+
+          <div class="architecture-layer">
+
+            <div class="layer-index">02</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>Audio Preprocessing</h3>
+                <span>PROCESSING</span>
+              </div>
+
+              <p>
+                Prepares the incoming audio for consistent analysis.
+              </p>
+
+              <div class="layer-items">
+                <span>Noise Handling</span>
+                <span>Resampling</span>
+                <span>Normalisation</span>
+                <span>Segmentation</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="flow-connector">
+            <span></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+
+
+          <!-- 03 FEATURE EXTRACTION -->
+
+          <div class="architecture-layer">
+
+            <div class="layer-index">03</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-wave-square"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>Feature Extraction</h3>
+                <span>ANALYSIS</span>
+              </div>
+
+              <p>
+                Extracts useful audio characteristics for the detection models.
+              </p>
+
+              <div class="layer-items">
+                <span>MFCC Features</span>
+                <span>Spectrogram</span>
+                <span>Frequency Patterns</span>
+                <span>Voice Characteristics</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="flow-connector">
+            <span></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+
+
+          <!-- 04 AI DETECTION -->
+
+          <div class="architecture-layer highlighted-layer">
+
+            <div class="layer-index">04</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>AI / ML Detection Engine</h3>
+                <span>INTELLIGENCE</span>
+              </div>
+
+              <p>
+                Evaluates audio patterns for indicators of potential voice manipulation.
+              </p>
+
+              <div class="layer-items">
+                <span>Deep Learning Models</span>
+                <span>Spoof Detection</span>
+                <span>Replay Analysis</span>
+                <span>Impersonation Indicators</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="flow-connector">
+            <span></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+
+
+          <!-- 05 RISK ASSESSMENT -->
+
+          <div class="architecture-layer">
+
+            <div class="layer-index">05</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>Risk Assessment Engine</h3>
+                <span>DECISION</span>
+              </div>
+
+              <p>
+                Combines model outputs and relevant indicators into an assessment.
+              </p>
+
+              <div class="layer-items">
+                <span>Risk Scoring</span>
+                <span>Confidence Evaluation</span>
+                <span>Decision Logic</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="flow-connector">
+            <span></span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+
+
+          <!-- 06 OUTPUT -->
+
+          <div class="architecture-layer output-layer">
+
+            <div class="layer-index">06</div>
+
+            <div class="layer-icon">
+              <i class="fa-solid fa-display"></i>
+            </div>
+
+            <div class="layer-content">
+
+              <div class="layer-heading">
+                <h3>Output & User Interface</h3>
+                <span>OUTPUT</span>
+              </div>
+
+              <p>
+                Displays the assessment and relevant risk indicators to the user.
+              </p>
+
+              <div class="layer-items">
+                <span>Risk Report</span>
+                <span>Visual Indicators</span>
+                <span>Warning / Alert</span>
+                <span>Assessment Summary</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+        </div>
+
+
+
+
+        <!-- TECHNOLOGY STACK -->
+
+        <div class="tech-stack-section">
+
+          <div class="section-heading">
+
+            <span class="section-label">POTENTIAL TECHNOLOGY STACK</span>
+
+            <h2>
+              Technology
+              <span class="gradient-text">Foundation</span>
+            </h2>
+
+            <p>
+              Technologies that can support the development of the system.
+              Actual implementation choices may vary.
+            </p>
+
+          </div>
+
+
+
+          <div class="tech-stack-grid">
+
+
+            <div class="tech-card">
+              <i class="fa-brands fa-python"></i>
+              <span>Python</span>
+            </div>
+
+
+            <div class="tech-card">
+              <i class="fa-solid fa-brain"></i>
+              <span>PyTorch / TensorFlow</span>
+            </div>
+
+
+            <div class="tech-card">
+              <i class="fa-solid fa-wave-square"></i>
+              <span>Librosa</span>
+            </div>
+
+
+            <div class="tech-card">
+              <i class="fa-solid fa-server"></i>
+              <span>FastAPI</span>
+            </div>
+
+
+            <div class="tech-card">
+              <i class="fa-solid fa-database"></i>
+              <span>PostgreSQL</span>
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+
+        <!-- ARCHITECTURE NOTE -->
+
+        <div class="architecture-note">
+
+          <i class="fa-solid fa-circle-info"></i>
+
+          <p>
+            <strong>Architecture note:</strong>
+            This diagram represents a conceptual system pipeline.
+            Individual models, processing steps, and integrations
+            depend on the final implementation.
+          </p>
+
+        </div>
+
+
+      </section>
+
+    </section>
+
+
+  </main>
+
+
+
+
+  <!-- ================================= -->
+  <!-- FOOTER -->
+  <!-- ================================= -->
+
+  <footer class="footer">
+
+    <div class="footer-brand">
+
+      <div class="brand-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+
+      <span>VOICE <strong>RAKSHAK</strong></span>
+
+    </div>
+
+
+    <p>
+      AI-powered voice security and authenticity risk assessment.
+    </p>
+
+
+    <div class="footer-bottom">
+
+      <span>© 2026 Voice Rakshak</span>
+
+      <span>
+        Designed for a safer digital voice ecosystem.
+      </span>
+
+    </div>
+
+  </footer>
+
+
+
+
+  <!-- ================================= -->
+  <!-- JAVASCRIPT : PAGE NAVIGATION -->
+  <!-- ================================= -->
+
+  <script>
+
+    function showPage(pageId) {
+
+      const pages = document.querySelectorAll('.page');
+      const buttons = document.querySelectorAll('.nav-btn');
+
+      // Hide all pages
+      pages.forEach(page => {
+        page.classList.remove('active');
+      });
+
+      // Remove active navigation
+      buttons.forEach(button => {
+        button.classList.remove('active');
+      });
+
+      // Show selected page
+      const selectedPage = document.getElementById(pageId);
+
+      const selectedButton = document.querySelector(
+        '.nav-btn[data-target="' + pageId + '"]'
+      );
+
+      if (selectedPage) {
+        selectedPage.classList.add('active');
+      }
+
+      if (selectedButton) {
+        selectedButton.classList.add('active');
+      }
+
+      // Close mobile menu
+      document.querySelector('.nav-links').classList.remove('menu-open');
+
+      // Scroll to top
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+
+    }
+
+
+    // MOBILE MENU
+
+    function toggleMenu() {
+
+      document.querySelector('.nav-links')
+        .classList.toggle('menu-open');
+
+    }
+
+  </script>
+
+</body>
+</html>

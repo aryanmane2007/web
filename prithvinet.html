@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07130f">
+    <title>PrithviNet AI | Earth Intelligence</title>
+    <link rel="stylesheet" href="prithvinet.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="brand" onclick="showPage('how'); return false;">
+            <div class="brand-icon">P</div>
+            <div>
+                <span class="brand-name">PRITHVINET<span class="brand-ai">.AI</span></span>
+                <small>EARTH INTELLIGENCE PLATFORM</small>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <button class="nav-btn active" data-target="how" onclick="showPage('how')">How It Works</button>
+            <button class="nav-btn" data-target="features" onclick="showPage('features')">What It Provides</button>
+            <button class="nav-btn" data-target="architecture" onclick="showPage('architecture')">Architecture</button>
+        </nav>
+
+        <a href="#project" class="nav-cta" onclick="showPage('how')">Explore Project ↗</a>
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+    </header>
+
+
+    <main id="project">
+
+        <!-- PAGE 1: HOW IT WORKS -->
+        <section class="page active" id="how">
+
+            <div class="hero section-container">
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        AI-POWERED GEOSPATIAL INTELLIGENCE
+                    </div>
+
+                    <h1>
+                        Understanding Earth.<br>
+                        <span class="gradient-text">Predicting Risk.</span><br>
+                        Protecting Lives.
+                    </h1>
+
+                    <p class="hero-description">
+                        PrithviNet-AI is an intelligent geospatial platform
+                        designed to transform Earth observation and environmental
+                        data into meaningful insights for disaster resilience,
+                        risk assessment and emergency response planning.
+                    </p>
+
+                    <div class="hero-actions">
+                        <button class="primary-btn" onclick="showPage('features')">
+                            Explore Capabilities <span>↗</span>
+                        </button>
+                        <button class="secondary-btn" onclick="showPage('architecture')">
+                            View Architecture
+                        </button>
+                    </div>
+
+                    <div class="hero-meta">
+                        <div><span class="meta-line"></span> GEOSPATIAL INTELLIGENCE</div>
+                        <div><span class="meta-line"></span> DISASTER RESILIENCE</div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="earth-core">
+                        <div class="earth-symbol">◉</div>
+                        <div class="earth-label">EARTH<br>INTELLIGENCE</div>
+                    </div>
+
+                    <div class="floating-card card-top">
+                        <span class="mini-icon">⌁</span>
+                        <div>
+                            <strong>GEOSPATIAL DATA</strong>
+                            <small>Multiple data layers</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-bottom">
+                        <span class="mini-icon">⌖</span>
+                        <div>
+                            <strong>RISK INTELLIGENCE</strong>
+                            <small>Decision support</small>
+                        </div>
+                    </div>
+
+                    <div class="orbit-point point-one"></div>
+                    <div class="orbit-point point-two"></div>
+                    <div class="orbit-point point-three"></div>
+                </div>
+            </div>
+
+
+            <div class="section-container workflow-section">
+                <div class="section-heading">
+                    <div class="eyebrow">THE PROCESS</div>
+                    <h2>How <span class="gradient-text">PrithviNet</span> Works</h2>
+                    <p>Turning complex environmental information into actionable intelligence.</p>
+                </div>
+
+                <div class="workflow-grid">
+
+                    <div class="workflow-card">
+                        <div class="step-number">01</div>
+                        <div class="feature-icon">◈</div>
+                        <h3>Data Collection</h3>
+                        <p>Gather relevant Earth observation, weather, rainfall, river, reservoir and terrain information.</p>
+                        <span class="card-tag">INPUT LAYER</span>
+                    </div>
+
+                    <div class="workflow-card">
+                        <div class="step-number">02</div>
+                        <div class="feature-icon">⌘</div>
+                        <h3>Data Processing</h3>
+                        <p>Organize, prepare and combine geospatial datasets into meaningful information layers.</p>
+                        <span class="card-tag">PROCESSING LAYER</span>
+                    </div>
+
+                    <div class="workflow-card">
+                        <div class="step-number">03</div>
+                        <div class="feature-icon">⌬</div>
+                        <h3>AI & Spatial Analysis</h3>
+                        <p>Analyze terrain, environmental conditions and spatial relationships to identify potential risks.</p>
+                        <span class="card-tag">INTELLIGENCE LAYER</span>
+                    </div>
+
+                    <div class="workflow-card">
+                        <div class="step-number">04</div>
+                        <div class="feature-icon">◎</div>
+                        <h3>Decision Support</h3>
+                        <p>Present insights for safer-zone planning, evacuation strategies and emergency resource management.</p>
+                        <span class="card-tag">OUTPUT LAYER</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="statement-section section-container">
+                <div>
+                    <div class="eyebrow">OUR APPROACH</div>
+                    <h2>From Earth Data to<br><span class="gradient-text">Meaningful Decisions.</span></h2>
+                </div>
+                <p>
+                    PrithviNet aims to connect geospatial information,
+                    intelligent analysis and emergency planning in one
+                    unified platform — supporting better preparedness
+                    and informed disaster-response decisions.
+                </p>
+            </div>
+
+            <div class="page-bottom section-container">
+                <span>01 / 03</span>
+                <button onclick="showPage('features')">Explore What It Provides →</button>
+            </div>
+        </section>
+
+
+        <!-- PAGE 2: WHAT IT PROVIDES -->
+        <section class="page" id="features">
+
+            <div class="page-hero section-container">
+                <div class="eyebrow"><span class="status-dot"></span> PLATFORM CAPABILITIES</div>
+                <h1>One Platform.<br><span class="gradient-text">Multiple Dimensions of Intelligence.</span></h1>
+                <p>
+                    Bringing together environmental monitoring, terrain intelligence
+                    and disaster-management capabilities to support informed action.
+                </p>
+            </div>
+
+
+            <div class="section-container">
+                <div class="capability-grid">
+
+                    <div class="capability-card large-card">
+                        <div class="feature-icon">◈</div>
+                        <span class="card-tag">01 / EARTH OBSERVATION</span>
+                        <h3>Geospatial Data Intelligence</h3>
+                        <p>
+                            Work with Earth observation and geographical information
+                            to understand locations, surface conditions and spatial patterns.
+                        </p>
+                        <div class="visual-decoration">EARTH / DATA / INSIGHT</div>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">⌁</div>
+                        <span class="card-tag">02 / WEATHER</span>
+                        <h3>Rainfall & Weather Analysis</h3>
+                        <p>Examine rainfall and weather information to understand changing environmental conditions.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">≋</div>
+                        <span class="card-tag">03 / HYDROLOGY</span>
+                        <h3>River & Reservoir Monitoring</h3>
+                        <p>Study rivers, reservoirs and hydrological information to support water-related risk assessment.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">⌁</div>
+                        <span class="card-tag">04 / TERRAIN</span>
+                        <h3>DEM & Terrain Analysis</h3>
+                        <p>Use elevation and terrain information to understand slopes, landforms and geographical conditions.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">◉</div>
+                        <span class="card-tag">05 / RISK INTELLIGENCE</span>
+                        <h3>Disaster Risk Assessment</h3>
+                        <p>Combine relevant spatial and environmental layers to support identification of potentially vulnerable areas.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">⬡</div>
+                        <span class="card-tag">06 / EMERGENCY PLANNING</span>
+                        <h3>Safe Zone Identification</h3>
+                        <p>Support the identification and evaluation of suitable locations for emergency camps and safe zones.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">➜</div>
+                        <span class="card-tag">07 / MOBILITY</span>
+                        <h3>Evacuation Route Planning</h3>
+                        <p>Support route planning by considering geographical conditions and identified risk areas.</p>
+                    </div>
+
+                    <div class="capability-card">
+                        <div class="feature-icon">♧</div>
+                        <span class="card-tag">08 / RESOURCE MANAGEMENT</span>
+                        <h3>Water Tanker Source Planning</h3>
+                        <p>Help evaluate potential water sources and plan tanker supply locations during emergency situations.</p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="impact-section section-container">
+                <div class="section-heading">
+                    <div class="eyebrow">WHERE IT CAN HELP</div>
+                    <h2>Designed for <span class="gradient-text">Real-World Challenges.</span></h2>
+                    <p>Potential application areas for geospatial intelligence and disaster resilience.</p>
+                </div>
+
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <span>🌊</span>
+                        <h3>Flood Preparedness</h3>
+                        <p>Understand water-related conditions and support flood-risk planning.</p>
+                    </div>
+                    <div class="impact-card">
+                        <span>🏔</span>
+                        <h3>Terrain Awareness</h3>
+                        <p>Use elevation and terrain information in geographical risk analysis.</p>
+                    </div>
+                    <div class="impact-card">
+                        <span>🧭</span>
+                        <h3>Emergency Response</h3>
+                        <p>Support evacuation, safe-zone and resource-planning decisions.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="page-bottom section-container">
+                <span>02 / 03</span>
+                <button onclick="showPage('architecture')">Explore System Architecture →</button>
+            </div>
+        </section>
+
+
+        <!-- PAGE 3: ARCHITECTURE -->
+        <section class="page" id="architecture">
+
+            <div class="page-hero section-container">
+                <div class="eyebrow"><span class="status-dot"></span> SYSTEM DESIGN</div>
+                <h1>Inside the <span class="gradient-text">PrithviNet</span> Ecosystem.</h1>
+                <p>
+                    A conceptual architecture connecting geospatial data,
+                    processing, intelligent analysis and user-facing decision support.
+                </p>
+            </div>
+
+
+            <div class="section-container architecture-section">
+
+                <div class="architecture-heading">
+                    <div>
+                        <div class="eyebrow">SYSTEM ARCHITECTURE</div>
+                        <h2>From Data Sources to <span class="gradient-text">Decision Support</span></h2>
+                    </div>
+                    <span class="architecture-label">CONCEPTUAL SYSTEM FLOW</span>
+                </div>
+
+
+                <div class="architecture-flow">
+
+                    <div class="architecture-layer">
+                        <div class="layer-heading">
+                            <span class="layer-index">01</span>
+                            <div>
+                                <h3>DATA SOURCES</h3>
+                                <p>Environmental and geographical inputs</p>
+                            </div>
+                        </div>
+
+                        <div class="layer-items">
+                            <div class="architecture-node">Satellite / EO Data</div>
+                            <div class="architecture-node">Weather & Rainfall</div>
+                            <div class="architecture-node">Rivers & Reservoirs</div>
+                            <div class="architecture-node">DEM & Terrain Data</div>
+                        </div>
+                    </div>
+
+                    <div class="flow-connector"><span>↓</span><small>DATA INGESTION</small></div>
+
+                    <div class="architecture-layer">
+                        <div class="layer-heading">
+                            <span class="layer-index">02</span>
+                            <div>
+                                <h3>DATA PROCESSING</h3>
+                                <p>Preparation and integration</p>
+                            </div>
+                        </div>
+
+                        <div class="layer-items">
+                            <div class="architecture-node">Data Collection</div>
+                            <div class="architecture-node">Preprocessing</div>
+                            <div class="architecture-node">Geospatial Integration</div>
+                        </div>
+                    </div>
+
+                    <div class="flow-connector"><span>↓</span><small>PROCESSED DATA</small></div>
+
+                    <div class="architecture-layer highlighted-layer">
+                        <div class="layer-heading">
+                            <span class="layer-index">03</span>
+                            <div>
+                                <h3>INTELLIGENCE & ANALYSIS</h3>
+                                <p>Spatial intelligence and analytical operations</p>
+                            </div>
+                        </div>
+
+                        <div class="layer-items">
+                            <div class="architecture-node">GIS Analysis</div>
+                            <div class="architecture-node">AI / ML Analysis</div>
+                            <div class="architecture-node">Terrain & Hydrology</div>
+                            <div class="architecture-node">Risk Assessment</div>
+                        </div>
+                    </div>
+
+                    <div class="flow-connector"><span>↓</span><small>ANALYTICAL OUTPUTS</small></div>
+
+                    <div class="architecture-layer">
+                        <div class="layer-heading">
+                            <span class="layer-index">04</span>
+                            <div>
+                                <h3>APPLICATION & DECISION SUPPORT</h3>
+                                <p>Information presented for emergency planning</p>
+                            </div>
+                        </div>
+
+                        <div class="layer-items">
+                            <div class="architecture-node">Risk Visualization</div>
+                            <div class="architecture-node">Safe Zone Planning</div>
+                            <div class="architecture-node">Evacuation Routes</div>
+                            <div class="architecture-node">Resource Planning</div>
+                        </div>
+                    </div>
+
+                    <div class="flow-connector"><span>↓</span><small>USER INTERACTION</small></div>
+
+                    <div class="output-layer">
+                        <div class="output-symbol">◎</div>
+                        <div>
+                            <h3>PRITHVINET-AI INTERFACE</h3>
+                            <p>Geospatial insights • Risk information • Decision-support outputs</p>
+                        </div>
+                        <span class="output-status">FINAL OUTPUT</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="architecture-note section-container">
+                <div class="feature-icon">✧</div>
+                <div>
+                    <h3>Built Around Connected Intelligence</h3>
+                    <p>
+                        Each layer has a defined role: data sources provide inputs,
+                        processing prepares information, analytical components
+                        generate insights, and the application layer presents
+                        those insights for decision support.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="page-bottom section-container">
+                <span>03 / 03</span>
+                <button onclick="showPage('how')">← Back to How It Works</button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-brand">
+            <div class="brand-icon">P</div>
+            <div>
+                <strong>PRITHVINET<span class="brand-ai">.AI</span></strong>
+                <small>EARTH INTELLIGENCE PLATFORM</small>
+            </div>
+        </div>
+
+        <p>Transforming geospatial information into meaningful intelligence.</p>
+        <span class="footer-copy">© 2026 PRITHVINET-AI • PROJECT SHOWCASE</span>
+    </footer>
+
+
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            const buttons = document.querySelectorAll('.nav-btn');
+
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            buttons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            const selectedPage = document.getElementById(pageId);
+            const selectedButton = document.querySelector(
+                '.nav-btn[data-target="' + pageId + '"]'
+            );
+
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+
+            if (selectedButton) {
+                selectedButton.classList.add('active');
+            }
+
+            document.querySelector('.nav-links').classList.remove('menu-open');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('menu-open');
+        }
+    </script>
+
+</body>
+</html>

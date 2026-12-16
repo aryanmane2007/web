@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061a1a">
+  <title>Swarna | AI-Based Plant Disease Detection System</title>
+  <link rel="stylesheet" href="swarna.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Swarna home" onclick="showPage('overview'); return false;">
+        <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
+        <span> SWARNA<span class="brand-dot">.</span></span>
+      </a>
+      <div class="top-center"><span class="live-dot"></span> INTELLIGENT AGRICULTURE</div>
+      <button class="menu-button" id="menuButton" aria-expanded="false" onclick="toggleMenu()"><span class="hamburger">☰</span> <span>Explore</span></button>
+      <nav class="menu-popover" id="menuPopover">
+        <button onclick="showPage('overview')">01&nbsp; Project overview</button>
+        <button onclick="showPage('working')">02&nbsp; How it works</button>
+        <button onclick="showPage('architecture')">03&nbsp; Architecture</button>
+      </nav>
+    </header>
+
+    <section class="experience">
+      <section class="left-panel">
+        <div class="left-topline"><span>AI FOR THE FIELDS</span><span class="index" id="pageIndex">01 / 03</span></div>
+        <div class="emblem" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="hero-copy">
+          <p class="eyebrow" id="eyebrow">A SMARTER WAY TO CARE FOR CROPS</p>
+          <h1 id="heroTitle">AI-Based Plant Disease <em>Detection System</em></h1>
+          <p class="hero-description" id="heroDescription">Powered by a custom-trained deep learning model built using over 26,000 plant images, with a knowledge-based AI assistant for farmer support.</p>
+          <button class="primary-button" id="primaryButton" onclick="showPage('working')">Explore how it works <span>↗</span></button>
+        </div>
+        <div class="tag-row" id="tagRow">
+          <span>26,000+ IMAGES</span><span>CUSTOM CNN MODEL</span><span>FARMER ASSISTANCE</span>
+        </div>
+        <div class="left-footer">
+          <span class="footer-kicker">TECHNOLOGY WITH PURPOSE</span>
+          <p>“Better understanding. <em>Healthier crops.</em>”</p>
+          <div class="footer-rule"><span></span> SWARNA PROJECT <span></span></div>
+        </div>
+      </section>
+
+      <section class="right-panel">
+        <div class="right-image"></div>
+        <div class="right-top-card glass-card" id="topInfo">
+          <span class="card-label">THE IDEA</span>
+          <h3>Built on our data. Designed for farmers.</h3>
+          <p>A custom-trained plant disease detection model, supported by a knowledge-based assistant for reliable agricultural guidance.</p>
+        </div>
+
+        <div class="right-content">
+          <div class="visual-heading">
+            <span class="visual-kicker" id="visualKicker">THE SWARNA EXPERIENCE</span>
+            <span class="visual-number" id="visualNumber">01 — OVERVIEW</span>
+          </div>
+
+          <div class="overview-visual page-visual active" id="overviewVisual">
+            <div class="scan-frame">
+              <div class="scan-corner tl"></div><div class="scan-corner tr"></div>
+              <div class="scan-corner bl"></div><div class="scan-corner br"></div>
+              <div class="scan-line"></div>
+              <div class="leaf-symbol">✳</div>
+              <div class="scan-caption"><span class="live-dot"></span> CUSTOM MODEL IMAGE ANALYSIS</div>
+            </div>
+            <div class="glass-grid">
+              <article class="mini-card">
+                <span class="mini-icon">◈</span><h3>Custom disease detection</h3>
+                <p>Fine-tuned ResNet18 model trained using our dataset of over 26,000 plant images.</p>
+              </article>
+              <article class="mini-card">
+                <span class="mini-icon">✧</span><h3>Knowledge-based Q&A</h3>
+                <p>Gemini API supports farmer questions using our curated agricultural knowledge base.</p>
+              </article>
+              <article class="wide-card">
+                <div class="wide-thumb"><span>✿</span></div>
+                <div><h3>Designed for farmer-friendly guidance</h3><p>Disease symptoms, causes, prevention, fertilizers, pesticides and natural care recommendations.</p></div>
+                <span class="wide-arrow">↗</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="working-visual page-visual" id="workingVisual">
+            <div class="process-panel glass-card">
+              <div class="process-head"><div><span class="card-label">THE JOURNEY</span><h2>From image to insight</h2></div><span class="step-count">04 STEPS</span></div>
+              <div class="process-step"><span class="step-no">01</span><div><h3>Capture a plant image</h3><p>Upload a photo or use the camera to provide a plant image.</p></div><span class="step-symbol">◎</span></div>
+              <div class="process-step"><span class="step-no">02</span><div><h3>Custom model detection</h3><p>Our fine-tuned ResNet18 model, trained on over 26,000 plant images, analyses the image and predicts the disease class.</p></div><span class="step-symbol">⌁</span></div>
+              <div class="process-step"><span class="step-no">03</span><div><h3>Ask questions with trusted knowledge</h3><p>Gemini API processes farmer questions using relevant information retrieved from our curated agricultural knowledge base.</p></div><span class="step-symbol">✧</span></div>
+              <div class="process-step"><span class="step-no">04</span><div><h3>Explore practical guidance</h3><p>Understand symptoms, causes, prevention, fertilizer and pesticide guidance, and natural remedies.</p></div><span class="step-symbol">↗</span></div>
+              <div class="process-note"><span class="live-dot"></span> Disease detection comes from our trained model; Gemini supports knowledge-based Q&A.</div>
+            </div>
+          </div>
+
+          <div class="architecture-visual page-visual" id="architectureVisual">
+            <div class="architecture-panel glass-card">
+              <div class="process-head"><div><span class="card-label">SYSTEM BLUEPRINT</span><h2>How the components connect</h2></div><span class="step-count">AI STACK</span></div>
+              <div class="arch-flow">
+                <div class="arch-node user-node"><span class="node-icon">⌂</span><div><b>Farmer interface</b><small>Image · Text · Voice</small></div></div>
+                <div class="connector"><span>↓</span><small>REQUEST</small></div>
+                <div class="arch-node api-node"><span class="node-icon">⌘</span><div><b>FastAPI backend</b><small>Application API · Request routing</small></div></div>
+                <div class="connector"><span>↓</span><small>PROCESSING</small></div>
+
+                <div class="arch-branches">
+                  <div class="arch-node"><span class="node-icon">◈</span><div><b>Custom CNN / ResNet18</b><small>26,000+ images · Disease prediction</small></div></div>
+                  <div class="arch-node"><span class="node-icon">✧</span><div><b>Gemini API</b><small>Knowledge-based farmer Q&A only</small></div></div>
+                </div>
+
+                <div class="connector"><span>↓</span><small>MODEL DATA & KNOWLEDGE</small></div>
+                <div class="arch-node data-node"><span class="node-icon">▤</span><div><b>MySQL + Agricultural Knowledge Base</b><small>Project data · Curated plant-health information</small></div></div>
+                <div class="arch-footnote">The disease detection model is independently trained on our plant image dataset. Gemini is used exclusively for Q&A, grounded in our curated agricultural knowledge base.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-nav glass-card">
+          <button class="nav-tab active" data-page="overview" onclick="showPage('overview')"><span>01</span> Overview</button>
+          <button class="nav-tab" data-page="working" onclick="showPage('working')"><span>02</span> How it works</button>
+          <button class="nav-tab" data-page="architecture" onclick="showPage('architecture')"><span>03</span> Architecture</button>
+        </div>
+      </section>
+    </section>
+    <div class="bottom-meta"><span>SWARNA — PLANT HEALTH INTELLIGENCE</span><span>BUILT AT THE INTERSECTION OF AI & AGRICULTURE <b>✳</b></span></div>
+  </main>
+  <script>
+    const pageContent = {
+      overview: {
+        index: "01 / 03", eyebrow: "A SMARTER WAY TO CARE FOR CROPS",
+        title: 'AI-Based Plant Disease <em>Detection System</em>',
+        description: "Powered by a custom-trained deep learning model built using over 26,000 plant images, with a knowledge-based AI assistant for farmer support.",
+        button: "Explore how it works", next: "working",
+        tags: ["26,000+ IMAGES", "CUSTOM CNN MODEL", "FARMER ASSISTANCE"],
+        kicker: "THE SWARNA EXPERIENCE", number: "01 — OVERVIEW",
+        topTitle: "Built on our data. Designed for farmers.",
+        topText: "A custom-trained plant disease detection model, supported by a knowledge-based assistant for reliable agricultural guidance."
+      },
+      working: {
+        index: "02 / 03", eyebrow: "A CLEAR PATH FROM OBSERVATION TO ACTION",
+        title: 'How <em>Swarna</em> Works',
+        description: "Our custom-trained model identifies plant diseases from images, while a separate knowledge-based AI assistant helps farmers understand results and explore practical guidance.",
+        button: "View system architecture", next: "architecture",
+        tags: ["26,000+ IMAGES", "RESNET18 MODEL", "GROUNDED Q&A"],
+        kicker: "THE DETECTION WORKFLOW", number: "02 — HOW IT WORKS",
+        topTitle: "Two specialised AI capabilities.",
+        topText: "Image-based disease detection runs on our trained model. Gemini is reserved for farmer Q&A using our curated knowledge base."
+      },
+      architecture: {
+        index: "03 / 03", eyebrow: "THE TECHNOLOGY BEHIND THE EXPERIENCE",
+        title: 'Inside the <em>Swarna</em> Architecture',
+        description: "A modular AI application combining a custom-trained ResNet18 model, a FastAPI backend, structured project data and a knowledge-grounded Gemini Q&A assistant.",
+        button: "Back to project overview", next: "overview",
+        tags: ["RESNET18", "FASTAPI", "KNOWLEDGE-BASED Q&A"],
+        kicker: "THE SYSTEM BLUEPRINT", number: "03 — ARCHITECTURE",
+        topTitle: "Independent detection. Grounded assistance.",
+        topText: "The trained vision model handles disease prediction, while Gemini supports farmer questions using curated agricultural knowledge."
+      }
+    };
+
+    function showPage(page) {
+      const data = pageContent[page];
+      if (!data) return;
+      document.querySelectorAll(".page-visual").forEach(el => el.classList.remove("active"));
+      document.getElementById(page + "Visual").classList.add("active");
+      document.querySelectorAll(".nav-tab").forEach(el => el.classList.toggle("active", el.dataset.page === page));
+      document.getElementById("pageIndex").textContent = data.index;
+      document.getElementById("eyebrow").textContent = data.eyebrow;
+      document.getElementById("heroTitle").innerHTML = data.title;
+      document.getElementById("heroDescription").textContent = data.description;
+      document.getElementById("primaryButton").innerHTML = data.button + ' <span>↗</span>';
+      document.getElementById("primaryButton").onclick = () => showPage(data.next);
+      document.getElementById("tagRow").innerHTML = data.tags.map(tag => `<span>${tag}</span>`).join("");
+      document.getElementById("visualKicker").textContent = data.kicker;
+      document.getElementById("visualNumber").textContent = data.number;
+      document.querySelector("#topInfo h3").textContent = data.topTitle;
+      document.querySelector("#topInfo p").textContent = data.topText;
+      closeMenu();
+    }
+    function toggleMenu() {
+      const menu = document.getElementById("menuPopover");
+      const button = document.getElementById("menuButton");
+      const open = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", open);
+    }
+    function closeMenu() {
+      document.getElementById("menuPopover").classList.remove("open");
+      document.getElementById("menuButton").setAttribute("aria-expanded", "false");
+    }
+  </script>
+</body>
+</html>
